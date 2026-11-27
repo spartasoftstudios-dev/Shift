@@ -1,10 +1,10 @@
 using UnrealBuildTool;
 
-public class CityPrototypeTarget : TargetRules
+public class ShiftEditorTarget : TargetRules
 {
-    public CityPrototypeTarget(TargetInfo Target) : base(Target)
+    public ShiftEditorTarget(TargetInfo Target) : base(Target)
     {
-        Type = TargetType.Game;
+        Type = TargetType.Editor;
         DefaultBuildSettings = BuildSettingsVersion.Latest;
         IncludeOrderVersion = EngineIncludeOrderVersion.Latest;
         ExtraModuleNames.Add("CityPrototype");

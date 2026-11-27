@@ -5,8 +5,8 @@
 
 namespace
 {
-const FIntPoint Factory(11, 20);
-const FIntPoint Shop(8, 20);
+const FIntPoint HousingFactoryLot(11, 20);
+const FIntPoint HousingShopLot(8, 20);
 const FIntPoint Court(7, 22);
 
 void BuildHousingStreet(FCityGrid& Grid, bool bExpansion)
@@ -20,8 +20,8 @@ void BuildHousingStreet(FCityGrid& Grid, bool bExpansion)
         Grid.Apply({X, 21}, ECityTool::Pipe);
     }
     for (int32 X = 6; X <= (bExpansion ? 11 : 8); ++X) Grid.Apply({X, 22}, ECityTool::Residential);
-    Grid.Apply(Factory, ECityTool::Industrial);
-    Grid.Apply(Shop, ECityTool::Commercial);
+    Grid.Apply(HousingFactoryLot, ECityTool::Industrial);
+    Grid.Apply(HousingShopLot, ECityTool::Commercial);
     if (bExpansion)
     {
         Grid.Apply({9, 20}, ECityTool::Commercial);
@@ -49,7 +49,7 @@ bool FCityHousingSupplyTest::RunTest(const FString& Parameters)
     BuildHousingStreet(Grid, false);
     const int32 BeforeExpansion = Grid.GetHousing().Waiting;
     FCitySnapshot Expanded = Grid.Snapshot();
-    At(Expanded, Factory).Development = uint8(ECityDevelopment::MillbankFoods);
+    At(Expanded, HousingFactoryLot).Development = uint8(ECityDevelopment::MillbankFoods);
     if (!TestTrue(TEXT("A larger workplace can open in the existing neighborhood"), Grid.Restore(Expanded))) return false;
     TestTrue(TEXT("More jobs increase demand for affordable homes"), Grid.GetHousing().Waiting > BeforeExpansion);
     const int32 InitialRent = Grid.Find(Court)->Rent;
@@ -95,8 +95,8 @@ bool FCityApartmentGrowthTest::RunTest(const FString& Parameters)
     FCityGrid Grid;
     BuildHousingStreet(Grid, true);
     FCitySnapshot Neighbourhood = Grid.Snapshot();
-    At(Neighbourhood, Factory).Development = uint8(ECityDevelopment::MillbankFoods);
-    At(Neighbourhood, Shop).Development = uint8(ECityDevelopment::AlderBasket);
+    At(Neighbourhood, HousingFactoryLot).Development = uint8(ECityDevelopment::MillbankFoods);
+    At(Neighbourhood, HousingShopLot).Development = uint8(ECityDevelopment::AlderBasket);
     At(Neighbourhood, Court).Development = uint8(ECityDevelopment::Townhomes);
     if (!TestTrue(TEXT("A growing neighborhood with townhomes loads"), Grid.Restore(Neighbourhood))) return false;
     const int32 PreviousRent = Grid.Find(Court)->Rent;

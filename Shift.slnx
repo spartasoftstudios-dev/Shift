@@ -10,14 +10,14 @@
     <Platform Name="Win64-arm64ec" />
   </Configurations>
   <Folder Name="/Engine/">
-    <Project Path="Intermediate/ProjectFiles/UE5.vcxproj" Id="d91e6b46-1d21-3e6a-9eac-60f4da52d97c">
+    <Project Path="Intermediate/ProjectFiles/UE5.vcxproj" Id="c64f6750-5c07-3a93-82cf-6de80db62283">
       <BuildType Project="BuiltWithUnrealBuildTool" />
       <Platform Project="Win64" />
       <Build Project="false" />
     </Project>
   </Folder>
   <Folder Name="/Games/">
-    <Project Path="Intermediate/ProjectFiles/SimCityPrototype.vcxproj" Id="2a558ed9-03d0-3caf-9f41-7c684b43e82d">
+    <Project Path="Intermediate/ProjectFiles/Shift.vcxproj" Id="38c1f0bf-794b-333a-8f20-4885c4a9dff7">
       <BuildType Solution="DebugGame Editor|Win64" Project="DebugGame_Editor" />
       <BuildType Solution="DebugGame Editor|Win64-arm64" Project="Win64_arm64_DebugGame_Editor" />
       <BuildType Solution="DebugGame Editor|Win64-arm64ec" Project="Win64_arm64ec_DebugGame_Editor" />
