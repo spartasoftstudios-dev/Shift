@@ -1,0 +1,278 @@
+[
+  {
+    "era": "Medieval",
+    "category": "Medieval",
+    "name": "SM_VillageCottage",
+    "height": 0.8984999656677246,
+    "position": [
+      -4.940000057220459,
+      0.0,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Medieval",
+    "category": "EraLife",
+    "name": "SM_GardenCroft",
+    "height": 0.8919702768325806,
+    "position": [
+      -2.4700000286102295,
+      0.0,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Medieval",
+    "category": "Borough",
+    "name": "SM_Longhouse",
+    "height": 0.645500123500824,
+    "position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Medieval",
+    "category": "Borough",
+    "name": "SM_JettyHouse",
+    "height": 1.79575777053833,
+    "position": [
+      2.4700000286102295,
+      0.0,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Medieval",
+    "category": "Borough",
+    "name": "SM_Roundhouse",
+    "height": 1.1090000867843628,
+    "position": [
+      4.940000057220459,
+      0.0,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Industrial",
+    "category": "EraLife",
+    "name": "SM_WorkersRow",
+    "height": 1.1485000848770142,
+    "position": [
+      -4.940000057220459,
+      -3.299999952316284,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Industrial",
+    "category": "Industry",
+    "name": "SM_BrickTerraces",
+    "height": 1.4438655376434326,
+    "position": [
+      -2.4700000286102295,
+      -3.299999952316284,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Industrial",
+    "category": "Borough",
+    "name": "SM_YardCottages",
+    "height": 0.8820000290870667,
+    "position": [
+      0.0,
+      -3.299999952316284,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Industrial",
+    "category": "Borough",
+    "name": "SM_OverseerVilla",
+    "height": 1.3962136507034302,
+    "position": [
+      2.4700000286102295,
+      -3.299999952316284,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Industrial",
+    "category": "Borough",
+    "name": "SM_CanalLoft",
+    "height": 1.7396477460861206,
+    "position": [
+      4.940000057220459,
+      -3.299999952316284,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Modern",
+    "category": "Architecture",
+    "name": "SM_House_Cottage",
+    "height": 0.7874999642372131,
+    "position": [
+      -4.940000057220459,
+      -6.599999904632568,
+      0.0
+    ],
+    "flipped_for_unreal": true
+  },
+  {
+    "era": "Modern",
+    "category": "Architecture",
+    "name": "SM_House_Gable",
+    "height": 1.6113953590393066,
+    "position": [
+      -2.4700000286102295,
+      -6.599999904632568,
+      0.0
+    ],
+    "flipped_for_unreal": true
+  },
+  {
+    "era": "Modern",
+    "category": "Architecture",
+    "name": "SM_House_Duplex",
+    "height": 1.1505978107452393,
+    "position": [
+      0.0,
+      -6.599999904632568,
+      0.0
+    ],
+    "flipped_for_unreal": true
+  },
+  {
+    "era": "Modern",
+    "category": "Borough",
+    "name": "SM_CourtyardHome",
+    "height": 1.1875,
+    "position": [
+      2.4700000286102295,
+      -6.599999904632568,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Modern",
+    "category": "Borough",
+    "name": "SM_SolarBungalow",
+    "height": 0.9611666798591614,
+    "position": [
+      4.940000057220459,
+      -6.599999904632568,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Futuristic",
+    "category": "Borough",
+    "name": "SM_GardenPod",
+    "height": 0.9409999847412109,
+    "position": [
+      -4.940000057220459,
+      -9.899999618530273,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Futuristic",
+    "category": "Borough",
+    "name": "SM_SkyDuplex",
+    "height": 1.531499981880188,
+    "position": [
+      -2.4700000286102295,
+      -9.899999618530273,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Futuristic",
+    "category": "Borough",
+    "name": "SM_HelixHome",
+    "height": 2.2739999294281006,
+    "position": [
+      0.0,
+      -9.899999618530273,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Futuristic",
+    "category": "Borough",
+    "name": "SM_CanopyHome",
+    "height": 1.2478642463684082,
+    "position": [
+      2.4700000286102295,
+      -9.899999618530273,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Futuristic",
+    "category": "Borough",
+    "name": "SM_GlassLoft",
+    "height": 2.003000020980835,
+    "position": [
+      4.940000057220459,
+      -9.899999618530273,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Trades",
+    "category": "Borough",
+    "name": "SM_Butcher",
+    "height": 0.9978741407394409,
+    "position": [
+      -2.4700000286102295,
+      -13.199999809265137,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Trades",
+    "category": "Borough",
+    "name": "SM_Tannery",
+    "height": 0.8225257992744446,
+    "position": [
+      0.0,
+      -13.199999809265137,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  },
+  {
+    "era": "Trades",
+    "category": "Borough",
+    "name": "SM_Smithy",
+    "height": 1.8270000219345093,
+    "position": [
+      2.4700000286102295,
+      -13.199999809265137,
+      0.0
+    ],
+    "flipped_for_unreal": false
+  }
+]

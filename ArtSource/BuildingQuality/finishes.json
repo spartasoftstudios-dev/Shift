@@ -1,0 +1,32 @@
+{
+  "Thatch": {
+    "Borough": ["HoneyThatch", "RoofStraw"]
+  },
+  "Timber": {
+    "Borough": ["Wood", "Oak", "Cedar", "Trim"],
+    "Architecture": ["CW_Wood"],
+    "Medieval": ["Wood", "Oak"],
+    "EraLife": ["Wood", "Oak"],
+    "IndustrialEra": ["Wood", "Oak"],
+    "Industry": ["Wood", "Oak"],
+    "Housing": ["Cedar"],
+    "Tourism": ["Wood", "Cedar"]
+  },
+  "Brick": {
+    "Borough": ["HearthBrick", "Clay"],
+    "Architecture": ["CW_Brick"],
+    "Civic": ["CC_Brick"],
+    "Downtown": ["Brick"],
+    "Economy": ["Brick"]
+  },
+  "Metal": {
+    "Borough": ["Iron", "Copper", "SolarInk"],
+    "Architecture": ["CW_Metal"],
+    "Civic": ["CC_Copper"],
+    "Downtown": ["Copper"],
+    "Economy": ["Steel"],
+    "IndustrialEra": ["Iron"],
+    "Housing": ["Steel", "Tin"],
+    "Utilities": ["CW_WaterMetal"]
+  }
+}

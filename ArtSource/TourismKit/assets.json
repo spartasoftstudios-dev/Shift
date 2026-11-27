@@ -1,0 +1,9 @@
+{
+  "source": "Original Blender meshes, lettering, and procedural paint authored for River Valley.",
+  "scene": "RiverValley_TourismKit.blend",
+  "assets": {
+    "SM_RiverfrontMarket": {"role": "Market weekend venue", "bounds_cm": [194, 186, 86]},
+    "SM_RiverInn": {"role": "Six-room hotel", "bounds_cm": [188, 184, 153]},
+    "SM_VisitorSatchel": {"role": "Visitor identification on the map", "bounds_cm": [10, 13, 11]}
+  }
+}

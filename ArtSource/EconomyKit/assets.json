@@ -1,0 +1,10 @@
+{
+  "source": "Original Blender meshes, lettering and procedural materials authored for River Valley.",
+  "scene": "RiverValley_EconomyKit.blend",
+  "assets": {
+    "SM_AlderBasket": {"role": "Branded grocery", "bounds_cm": [192, 183, 87]},
+    "SM_MillbankFoods": {"role": "Branded food processor", "bounds_cm": [194, 181, 97]},
+    "SM_Townhomes": {"role": "Three-household residential development", "bounds_cm": [182, 180, 122]},
+    "SM_MillbankVan": {"role": "Millbank local delivery vehicle", "bounds_cm": [74, 31, 28]}
+  }
+}

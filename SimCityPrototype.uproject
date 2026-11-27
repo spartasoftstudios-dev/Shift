@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "An original isometric city-building prototype.",
+  "Modules": [
+    { "Name": "CityPrototype", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}

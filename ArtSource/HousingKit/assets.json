@@ -1,0 +1,8 @@
+{
+  "source": "Original Blender meshes and procedural paint authored for River Valley.",
+  "scene": "RiverValley_HousingKit.blend",
+  "assets": {
+    "SM_CourtApartments": {"role": "Six-household apartment building", "bounds_cm": [191, 183, 175]},
+    "SM_RiversideShelter": {"role": "Single-household self-built home", "bounds_cm": [167, 154, 69]}
+  }
+}

@@ -1,0 +1,58 @@
+[00:00:00.809] Setting temp directory to 'C:\Users\Bradicus\AppData\Local\Temp\UnrealBuildTool\d6d26dcd'
+[00:00:00.860]     Registering build platform: UnrealBuildTool.AndroidPlatformFactory
+[00:00:00.973] Unable to find valid SDK(s) for Android:
+[00:00:00.973]   Found Sdk Version, MinRequired=r27c, MaxRequired=r29.
+[00:00:00.973]   Found AutoSdk Version, Required=r27c.
+[00:00:00.975]         Registering build platform: Android - buildable: False
+[00:00:00.994]     Registering build platform: UnrealBuildTool.IOSPlatformFactory
+[00:00:01.069] Unable to find valid SDK(s) for IOS:
+[00:00:01.069]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:01.069]   Found AutoSdk Version, Required=26.1.1.
+[00:00:01.069]         Registering build platform: IOS - buildable: False
+[00:00:01.070]     Registering build platform: UnrealBuildTool.LinuxPlatformFactory
+[00:00:01.077] Unable to find valid SDK(s) for Linux:
+[00:00:01.077]   Found Sdk Version, Required=v26_clang-20.1.8-rockylinux8.
+[00:00:01.077]   Found AutoSdk Version, Required=v26_clang-20.1.8-rockylinux8.
+[00:00:01.077]         Registering build platform: Linux - buildable: False
+[00:00:01.077]         Registering build platform: LinuxArm64 - buildable: False
+[00:00:01.078]     Registering build platform: UnrealBuildTool.MacPlatformFactory
+[00:00:01.085] Unable to find valid SDK(s) for Mac:
+[00:00:01.085]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:01.085]   Found AutoSdk Version, Required=26.1.1.
+[00:00:01.086]         Registering build platform: Mac - buildable: False
+[00:00:01.086]     Registering build platform: UnrealBuildTool.TVOSPlatformFactory
+[00:00:01.090] Unable to find valid SDK(s) for TVOS:
+[00:00:01.090]   Found Sdk Version, MinRequired=1100.0.0.0, MaxRequired=8999.0.
+[00:00:01.090]   Found AutoSdk Version, Required=26.1.1.
+[00:00:01.090]         Registering build platform: TVOS - buildable: False
+[00:00:01.090]     Registering build platform: UnrealBuildTool.WindowsPlatformFactory
+[00:00:01.115] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (1)
+[00:00:01.116] Found Windows 10 SDK root at C:\Program Files (x86)\Windows Kits\10 (2)
+[00:00:01.118] Found Windows 10 SDK version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:01.118] Found Universal CRT version 10.0.22621.0 at C:\Program Files (x86)\Windows Kits\10
+[00:00:01.131] Win64 Installed SDK(s): MinVersion_Sdk=10.0.19041.0, MaxVersion_Sdk=10.9.99999.0, CurrentVersion_Sdk=10.0.22621.0, Version_AutoSdk=10.0.22621.0, CurrentVersion_AutoSdk=
+[00:00:01.131]         Registering build platform: Win64 - buildable: True
+[00:00:01.132]     Registering build platform: UnrealBuildTool.VisionOSPlatformFactory
+[00:00:01.134]         Registering build platform: VisionOS - buildable: False
+[00:00:01.144] ##PlatformValidate: Win64 VALID 10.0.22621.0
+[00:00:01.149] ##PlatformValidate: Mac INVALID 26.1.1
+[00:00:01.149] ##PlatformValidate: IOS INVALID 26.1.1
+[00:00:01.149] ##PlatformValidate: Android INVALID r27c
+[00:00:01.149] ##PlatformValidate: Linux INVALID v26_clang-20.1.8-rockylinux8
+[00:00:01.149] ##PlatformValidate: LinuxArm64 INVALID <UNKNOWN>
+[00:00:01.150] ##PlatformValidate: TVOS INVALID 26.1.1
+[00:00:01.150] ##PlatformValidate: VisionOS INVALID <UNKNOWN>
+[00:00:01.150] Unable to find required SDK version 'MainVersion' for platform LinuxArm64. Check your SDK.json files
+[00:00:01.150] Unable to find required SDK version 'MainVersion' for platform VisionOS. Check your SDK.json files
+[00:00:01.158] WriteFileIfChanged() wrote 0 changed files of 1 requested writes.
+[00:00:01.160] 
+[00:00:01.160] Timeline:
+[00:00:01.161] [  0.000]  +0.929 Main
+[00:00:01.163]    0.104          [  0.103]  +0.201 Apply XmlConfig
+[00:00:01.163]    0.332          [  0.332]  +0.248 AddTelemetry
+[00:00:01.163]    0.615          [  0.615]  +0.313 RegisterPlatforms
+[00:00:01.163] [  0.946]  +0.006 TelemetryService.FlushEvents
+[00:00:01.163] [  0.954]
+[00:00:01.163] 
+[00:00:01.164] Result: Succeeded
+[00:00:01.164] Total execution time: 0.95 seconds
