@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/the-long-shift.jpg" alt="The Long Shift — a developed riverside city with the in-game interface visible" width="100%">
+  <img src="docs/media/the-long-shift.jpg" alt="The Long Shift — a close-up of modern buildings, paved streets, and city services with the complete game interface visible" width="100%">
 </p>
 
 # The Long Shift
@@ -21,10 +21,10 @@ The Long Shift pairs a bright miniature world with connected city-management sys
 ## One settlement, three eras
 
 <p align="center">
-  <img src="docs/media/three-eras.gif" alt="Animated development showcase cycling through Medieval, Industrial Revolution, and Modern cities, with the game UI visible" width="960">
+  <img src="docs/media/three-eras.gif" alt="Close-up architecture comparison across Medieval, Industrial Revolution, and Modern eras, with the complete game UI visible" width="960">
 </p>
 
-*Development showcases with the in-game UI. The animation cycles through prepared city captures; it is not a real-time gameplay recording.*
+*The same neighbourhood, seen up close as its architecture changes. All gameplay images retain the complete in-game UI. GIFs alternate prepared development screenshots; they are not real-time gameplay recordings.*
 
 | Era | Homes and local economy | Services and infrastructure |
 | --- | --- | --- |
@@ -32,20 +32,70 @@ The Long Shift pairs a bright miniature world with connected city-management sys
 | **Industrial Revolution** | Residential lots, brick terraces, shops, workshops, and brickworks alongside established village trades | Paved roads, power plants, pumps, clinics, fire stations, schools, libraries, waste transfer stations, road trade depots, rail freight terminals, and river shipyards |
 | **Modern** | Family homes, townhomes, apartments, shops, offices, and industrial workplaces | Police stations, hospitals, colleges, museums, recycling centres, bus stops, passenger stations, riverfront market grounds, and hotels, alongside earlier services and freight networks |
 
+### Explore the buildings up close
+
+Each era has matching daylight and night captures. Open a gallery to see individual buildings at full resolution, then explore the surrounding neighbourhood.
+
 <details>
-<summary><strong>Explore the full-size era gallery</strong></summary>
+<summary><strong>Medieval — cottages, markets, and village trades · day &amp; night</strong></summary>
 
-### Medieval — a village finding its feet
+![Close-up Medieval buildings in daylight and after dark, with the complete game UI](docs/media/medieval-day-night.gif)
 
-![A large medieval settlement with cottages, village trades, dirt streets, and the complete game UI](docs/media/medieval.jpg)
+**Buildings up close — daylight**
 
-### Industrial Revolution — new opportunities, new responsibilities
+![Medieval cottages, market stalls, wells, mills, and farms seen up close in daylight with the complete game UI](docs/media/medieval.jpg)
 
-![An industrial settlement with brick neighbourhoods, industry, civic buildings, and the complete game UI](docs/media/industrial.jpg)
+**Buildings up close — after dark**
 
-### Modern — room for a city to flourish
+![The same Medieval streets after dark, with lit windows and the complete game UI](docs/media/medieval-night.jpg)
 
-![A developed modern city with varied housing, workplaces, services, and the complete game UI](docs/media/modern.jpg)
+**Around the neighbourhood**
+
+![A closer view of a larger Medieval neighbourhood in daylight, with the complete game UI](docs/media/medieval-neighbourhood-day.jpg)
+
+![The Medieval neighbourhood at night, with the complete game UI](docs/media/medieval-neighbourhood-night.jpg)
+
+</details>
+
+<details>
+<summary><strong>Industrial Revolution — brick terraces, workshops, and utilities · day &amp; night</strong></summary>
+
+![Close-up Industrial buildings in daylight and after dark, with the complete game UI](docs/media/industrial-day-night.gif)
+
+**Buildings up close — daylight**
+
+![Industrial brick terraces, workshops, civic buildings, and utilities seen up close in daylight with the complete game UI](docs/media/industrial.jpg)
+
+**Buildings up close — after dark**
+
+![The same Industrial streets after dark, with lit windows and the complete game UI](docs/media/industrial-night.jpg)
+
+**Around the neighbourhood**
+
+![A closer view of a larger Industrial neighbourhood in daylight, with the complete game UI](docs/media/industrial-neighbourhood-day.jpg)
+
+![The Industrial neighbourhood at night, with the complete game UI](docs/media/industrial-neighbourhood-night.jpg)
+
+</details>
+
+<details>
+<summary><strong>Modern — taller buildings, paved streets, and city services · day &amp; night</strong></summary>
+
+![Close-up Modern buildings in daylight and after dark, with the complete game UI](docs/media/modern-day-night.gif)
+
+**Buildings up close — daylight**
+
+![Modern buildings, shops, paved streets, parks, and city services seen up close in daylight with the complete game UI](docs/media/modern.jpg)
+
+**Buildings up close — after dark**
+
+![The same Modern streets after dark, with illuminated towers and the complete game UI](docs/media/modern-night.jpg)
+
+**Around the neighbourhood**
+
+![A closer view of a larger Modern neighbourhood in daylight, with the complete game UI](docs/media/modern-neighbourhood-day.jpg)
+
+![The Modern neighbourhood at night, with the complete game UI](docs/media/modern-neighbourhood-night.jpg)
 
 </details>
 
